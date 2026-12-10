@@ -318,6 +318,12 @@ p#contact-text{
   background-color:#009dff;
   margin-bottom: 10px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 4px 6px;
+  text-decoration: none;
 }
 
 .link:hover{
